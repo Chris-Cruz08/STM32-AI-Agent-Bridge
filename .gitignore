@@ -1,0 +1,21 @@
+# secrets
+.env
+
+# python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# ide / os
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+
+# coursework / drafts
+Defence_Flowcharts*.pdf
+defense_*.html
+design_drafts.html
+emd*.png
+preview/
